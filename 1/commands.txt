@@ -5,3 +5,33 @@ rmiregistry
 java -Djava.rmi.server.hostname=localhost Server
 
 java Client
+
+1.1) Addition : return num1 + num2;
+
+1.4) Subtraction : return num1 - num2;
+
+1.2) Multiplication : return num1 * num2;
+
+1.3) Division : return num1 / num2;
+
+1.5) Power of 2 : return (int)Math.pow(2, num1);
+
+1.6) °C to °F : return (num1 * 9/5) + 32;
+
+1.7) mi to km : return num1 * 1.60934;
+
+1.8) echo : return "Hello " + name;
+
+(Note on side: “change return type & function name accordingly”)
+
+1.9) String comparison :
+return str1.compareTo(str2) > 0 ? str1 : str2;
+
+1.10) count vowels :
+
+return (int)str.toLowerCase().chars()
+    .filter(c -> "aeiou".indexOf(c) >= 0)
+    .count();
+
+1.11) factorial :
+return n <= 1 ? 1 : n * factorial(n - 1);
