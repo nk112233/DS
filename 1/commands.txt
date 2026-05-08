@@ -1,0 +1,7 @@
+javac *.java
+
+rmiregistry
+
+java -Djava.rmi.server.hostname=localhost Server
+
+java Client

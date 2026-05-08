@@ -1,0 +1,9 @@
+idlj -Fall Reverse.idl
+
+javac *.java ReverseModule/*.java
+
+orbd -ORBInitialPORT 1050
+
+java ReverseServer -ORBInitialPort 1050 -ORBInitialHost localhost
+
+java ReverseClient -ORBInitialPort 1050 -ORBInitialHost localhost

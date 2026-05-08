@@ -1,0 +1,7 @@
+module ReverseModule{
+    interface Rerverse {
+
+        string reverse_string(in string str);
+
+    };
+}

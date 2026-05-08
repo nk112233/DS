@@ -1,0 +1,6 @@
+export MPJ_HOME = /path/mpj
+export PATH = $PATH:/path/mpj/bin 
+
+javac -cp $MPJ_HOME/lib/mpj.jar PracMPI.java
+
+mpjrun.sh -np 4 PracMPI
